@@ -1,0 +1,277 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.freewind.permissionrequestdemo"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:3:5-65
+11-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:3:22-62
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:4:5-77
+12-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:4:22-74
+13    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+13-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:5:5-71
+13-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:5:22-68
+14    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+14-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:6:5-79
+14-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:6:22-76
+15    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+15-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:7:5-81
+15-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:7:22-78
+16    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+16-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:8:5-85
+16-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:8:22-82
+17    <uses-permission android:name="android.permission.READ_CONTACTS" />
+17-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:9:5-72
+17-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:9:22-69
+18    <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+18-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:10:5-73
+18-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:10:22-70
+19    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+19-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:11:5-71
+19-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:11:22-68
+20    <uses-permission android:name="android.permission.READ_CALENDAR" />
+20-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:12:5-72
+20-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:12:22-69
+21    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+21-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:13:5-73
+21-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:13:22-70
+22    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+22-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:14:5-76
+22-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:14:22-73
+23    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+23-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:15:5-75
+23-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:15:22-72
+24    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+24-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:16:5-75
+24-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:16:22-72
+25    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+25-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:17:5-90
+25-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:17:22-87
+26    <uses-permission
+26-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:18:5-107
+27        android:name="android.permission.READ_EXTERNAL_STORAGE"
+27-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:18:22-77
+28        android:maxSdkVersion="32" />
+28-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:18:78-104
+29    <uses-permission
+29-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:19:5-108
+30        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+30-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:19:22-78
+31        android:maxSdkVersion="29" />
+31-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:19:79-105
+32    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+32-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:20:5-73
+32-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:20:22-70
+33    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+33-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:21:5-76
+33-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:21:22-73
+34    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+34-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:22:5-78
+34-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:22:22-75
+35    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" />
+35-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:23:5-78
+35-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:23:22-75
+36    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+36-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:24:5-75
+36-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:24:22-72
+37    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" />
+37-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:25:5-77
+37-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:25:22-74
+38    <uses-permission android:name="android.permission.CALL_PHONE" />
+38-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:26:5-69
+38-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:26:22-66
+39    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+39-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:27:5-77
+39-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:27:22-74
+40    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+40-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:28:5-72
+40-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:28:22-69
+41    <uses-permission android:name="android.permission.WRITE_CALL_LOG" />
+41-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:29:5-73
+41-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:29:22-70
+42    <uses-permission android:name="android.permission.ADD_VOICEMAIL" />
+42-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:30:5-72
+42-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:30:22-69
+43    <uses-permission android:name="android.permission.SEND_SMS" />
+43-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:31:5-67
+43-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:31:22-64
+44    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+44-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:32:5-70
+44-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:32:22-67
+45    <uses-permission android:name="android.permission.READ_SMS" />
+45-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:33:5-67
+45-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:33:22-64
+46    <uses-permission android:name="android.permission.RECEIVE_WAP_PUSH" />
+46-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:34:5-75
+46-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:34:22-72
+47    <uses-permission android:name="android.permission.RECEIVE_MMS" />
+47-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:35:5-70
+47-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:35:22-67
+48    <uses-permission android:name="android.permission.BODY_SENSORS" />
+48-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:36:5-71
+48-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:36:22-68
+49    <uses-permission android:name="android.permission.BODY_SENSORS_BACKGROUND" />
+49-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:37:5-82
+49-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:37:22-79
+50    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+50-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:38:5-79
+50-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:38:22-76
+51    <uses-permission android:name="android.permission.UWB_RANGING" />
+51-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:39:5-70
+51-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:39:22-67
+52    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+52-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:40:5-79
+52-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:40:22-76
+53    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+53-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:41:5-74
+53-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:41:22-71
+54    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+54-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:42:5-78
+54-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:42:22-75
+55    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+55-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:43:5-73
+55-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:43:22-70
+56    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+56-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:44:5-83
+56-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:44:22-80
+57    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+57-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:45:5-78
+57-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:45:22-75
+58    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+58-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:46:5-82
+58-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:46:22-79
+59    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+59-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:47:5-95
+59-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:47:22-92
+60
+61    <permission
+61-->[androidx.core:core:1.15.0] /Users/peng.li/.gradle/caches/transforms-4/0743122865d33ec0ad11b1e9baaad496/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+62        android:name="com.freewind.permissionrequestdemo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+62-->[androidx.core:core:1.15.0] /Users/peng.li/.gradle/caches/transforms-4/0743122865d33ec0ad11b1e9baaad496/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+63        android:protectionLevel="signature" />
+63-->[androidx.core:core:1.15.0] /Users/peng.li/.gradle/caches/transforms-4/0743122865d33ec0ad11b1e9baaad496/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+64
+65    <uses-permission android:name="com.freewind.permissionrequestdemo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+65-->[androidx.core:core:1.15.0] /Users/peng.li/.gradle/caches/transforms-4/0743122865d33ec0ad11b1e9baaad496/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+65-->[androidx.core:core:1.15.0] /Users/peng.li/.gradle/caches/transforms-4/0743122865d33ec0ad11b1e9baaad496/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+66
+67    <application
+67-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:48:5-61:19
+68        android:allowBackup="true"
+68-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:49:9-35
+69        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+69-->[androidx.core:core:1.15.0] /Users/peng.li/.gradle/caches/transforms-4/0743122865d33ec0ad11b1e9baaad496/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+70        android:debuggable="true"
+71        android:extractNativeLibs="false"
+72        android:label="@string/app_name"
+72-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:50:9-41
+73        android:supportsRtl="true"
+73-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:51:9-35
+74        android:theme="@style/Theme.Material3Demo" >
+74-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:52:9-51
+75        <activity
+75-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:53:9-60:20
+76            android:name="com.freewind.permissionrequestdemo.MainActivity"
+76-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:54:13-41
+77            android:exported="true" >
+77-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:55:13-36
+78            <intent-filter>
+78-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:56:13-59:29
+79                <action android:name="android.intent.action.MAIN" />
+79-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:57:17-69
+79-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:57:25-66
+80
+81                <category android:name="android.intent.category.LAUNCHER" />
+81-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:58:17-77
+81-->/Users/peng.li/workspace/freewind-demos/android-compose-permission-request-demo/app/src/main/AndroidManifest.xml:58:27-74
+82            </intent-filter>
+83        </activity>
+84        <activity
+84-->[androidx.compose.ui:ui-tooling-android:1.8.2] /Users/peng.li/.gradle/caches/transforms-4/f212686abefaba48df2462456385d6d9/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+85            android:name="androidx.compose.ui.tooling.PreviewActivity"
+85-->[androidx.compose.ui:ui-tooling-android:1.8.2] /Users/peng.li/.gradle/caches/transforms-4/f212686abefaba48df2462456385d6d9/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+86            android:exported="true" />
+86-->[androidx.compose.ui:ui-tooling-android:1.8.2] /Users/peng.li/.gradle/caches/transforms-4/f212686abefaba48df2462456385d6d9/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+87        <activity
+87-->[androidx.compose.ui:ui-test-manifest:1.8.2] /Users/peng.li/.gradle/caches/transforms-4/2be760261ffde4e7f4511d2ebec06598/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:23:9-26:79
+88            android:name="androidx.activity.ComponentActivity"
+88-->[androidx.compose.ui:ui-test-manifest:1.8.2] /Users/peng.li/.gradle/caches/transforms-4/2be760261ffde4e7f4511d2ebec06598/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:24:13-63
+89            android:exported="true"
+89-->[androidx.compose.ui:ui-test-manifest:1.8.2] /Users/peng.li/.gradle/caches/transforms-4/2be760261ffde4e7f4511d2ebec06598/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:25:13-36
+90            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+90-->[androidx.compose.ui:ui-test-manifest:1.8.2] /Users/peng.li/.gradle/caches/transforms-4/2be760261ffde4e7f4511d2ebec06598/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:26:13-76
+91
+92        <provider
+92-->[androidx.emoji2:emoji2:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/3631b6d9db683efbb4fca30dfbd6e725/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+93            android:name="androidx.startup.InitializationProvider"
+93-->[androidx.emoji2:emoji2:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/3631b6d9db683efbb4fca30dfbd6e725/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+94            android:authorities="com.freewind.permissionrequestdemo.androidx-startup"
+94-->[androidx.emoji2:emoji2:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/3631b6d9db683efbb4fca30dfbd6e725/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+95            android:exported="false" >
+95-->[androidx.emoji2:emoji2:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/3631b6d9db683efbb4fca30dfbd6e725/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+96            <meta-data
+96-->[androidx.emoji2:emoji2:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/3631b6d9db683efbb4fca30dfbd6e725/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+97                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+97-->[androidx.emoji2:emoji2:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/3631b6d9db683efbb4fca30dfbd6e725/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+98                android:value="androidx.startup" />
+98-->[androidx.emoji2:emoji2:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/3631b6d9db683efbb4fca30dfbd6e725/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+99            <meta-data
+99-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/peng.li/.gradle/caches/transforms-4/336754d78fba0a24c8c50d52abb63ce2/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:29:13-31:52
+100                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+100-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/peng.li/.gradle/caches/transforms-4/336754d78fba0a24c8c50d52abb63ce2/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:30:17-78
+101                android:value="androidx.startup" />
+101-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/peng.li/.gradle/caches/transforms-4/336754d78fba0a24c8c50d52abb63ce2/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:31:17-49
+102            <meta-data
+102-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+103                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+104                android:value="androidx.startup" />
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+105        </provider>
+106
+107        <receiver
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+108            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+108-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+109            android:directBootAware="false"
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+110            android:enabled="true"
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+111            android:exported="true"
+111-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+112            android:permission="android.permission.DUMP" >
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+114                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+115            </intent-filter>
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+117                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+120                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+123                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/peng.li/.gradle/caches/transforms-4/76470350b73484e5cf869ddb44eb3fe0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+124            </intent-filter>
+125        </receiver>
+126    </application>
+127
+128</manifest>
